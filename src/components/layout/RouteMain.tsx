@@ -12,8 +12,11 @@ export default function RouteMain({ children }: RouteMainProps) {
     pathname === "/medan" || pathname?.startsWith("/medan/");
   const isSemarangRoute =
     pathname === "/semarang" || pathname?.startsWith("/semarang/");
+  const isBalikpapanSamarindaRoute =
+    pathname === "/balikpapan-samarinda" ||
+    pathname?.startsWith("/balikpapan-samarinda/");
 
-  if (isMedanRoute || isSemarangRoute) {
+  if (isMedanRoute || isSemarangRoute || isBalikpapanSamarindaRoute) {
     return <div className="flex-grow">{children}</div>;
   }
 

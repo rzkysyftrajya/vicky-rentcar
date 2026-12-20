@@ -189,8 +189,13 @@ export function RouteNavbar() {
   const pathname = usePathname();
   const isSemarangRoute = pathname === "/semarang" || pathname?.startsWith("/semarang/");
   const isResizableNavbarDemo = pathname === "/resizable-navbar-demo";
+  const isBalikpapanSamarindaRoute =
+    pathname === "/balikpapan-samarinda" ||
+    pathname?.startsWith("/balikpapan-samarinda/");
 
-  return isSemarangRoute || isResizableNavbarDemo ? null : <Navbar />;
+  return isSemarangRoute || isResizableNavbarDemo || isBalikpapanSamarindaRoute
+    ? null
+    : <Navbar />;
 }
 
 export function RouteFooter() {
