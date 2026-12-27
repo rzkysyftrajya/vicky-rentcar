@@ -1,0 +1,30 @@
+{
+  "dataset": "MASSIVE 1.1 Indonesian id-ID",
+  "datasetLicense": "CC BY 4.0",
+  "trainingRows": 11514,
+  "testRows": 2974,
+  "labels": 60,
+  "sourcePartition": "official dataset train/test partitions; source_group checked",
+  "models": {
+    "word-unigram": {
+      "accuracy": 0.8056489576328177,
+      "macroPrecision": 0.7611036265783306,
+      "macroRecall": 0.7328484151533435,
+      "macroF1": 0.7343748972780488,
+      "vocabularySize": 5287,
+      "trainingMs": 61,
+      "testInferenceMs": 207,
+      "averageInferenceMs": 0.07
+    },
+    "character-2-to-5-gram": {
+      "accuracy": 0.7948890383322125,
+      "macroPrecision": 0.7362486250385089,
+      "macroRecall": 0.7709047053436786,
+      "macroF1": 0.7423278450760388,
+      "vocabularySize": 29762,
+      "trainingMs": 676,
+      "testInferenceMs": 5498,
+      "averageInferenceMs": 1.849
+    }
+  }
+}

@@ -15,8 +15,15 @@ export default function RouteMain({ children }: RouteMainProps) {
   const isBalikpapanSamarindaRoute =
     pathname === "/balikpapan-samarinda" ||
     pathname?.startsWith("/balikpapan-samarinda/");
+  const isBanjarmasinRoute =
+    pathname === "/banjarmasin" || pathname?.startsWith("/banjarmasin/");
 
-  if (isMedanRoute || isSemarangRoute || isBalikpapanSamarindaRoute) {
+  if (
+    isMedanRoute ||
+    isSemarangRoute ||
+    isBalikpapanSamarindaRoute ||
+    isBanjarmasinRoute
+  ) {
     return <div className="flex-grow">{children}</div>;
   }
 

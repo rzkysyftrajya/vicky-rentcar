@@ -1,0 +1,104 @@
+[
+  {
+    "id": "vrn-banjarmasin-avanza",
+    "name": "Toyota Avanza",
+    "slug": "toyota-avanza",
+    "category": "vehicle",
+    "description": "Model yang tercantum pada data armada Banjarmasin yang sudah ada.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["mobilitas harian", "perjalanan keluarga"],
+    "highlights": ["MPV"],
+    "image": "/armada/toyota-all-new-avanza.webp",
+    "alt": "Toyota Avanza dari daftar armada Banjarmasin",
+    "capacity": 7,
+    "capacity_label": "Hingga 7 penumpang",
+    "usage": "Pilihan untuk mobilitas harian dan perjalanan keluarga; sesuaikan kebutuhan ruang dengan bagasi.",
+    "details": [
+      { "label": "Transmisi", "value": "NEEDS_CONFIGURATION" },
+      { "label": "Fasilitas", "value": "NEEDS_CONFIGURATION" }
+    ],
+    "status_note": "Model dan kapasitas berasal dari konfigurasi Banjarmasin yang sudah ada; ketersediaan unit per tanggal tetap perlu dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Konfigurasi armada Banjarmasin yang sudah ada di repository",
+        "url": "https://www.vickyrentcarnusantara.com/banjarmasin/",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "vrn-banjarmasin-innova-reborn",
+    "name": "Innova Reborn",
+    "slug": "innova-reborn",
+    "category": "vehicle",
+    "description": "Model yang tercantum pada data armada Banjarmasin yang sudah ada.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["perjalanan keluarga", "agenda dengan beberapa titik tujuan"],
+    "highlights": ["MPV"],
+    "image": "/armada/innova-reborn.webp",
+    "alt": "Innova Reborn dari daftar armada Banjarmasin",
+    "capacity": 7,
+    "capacity_label": "Hingga 7 penumpang",
+    "usage": "Pilihan untuk perjalanan keluarga atau agenda dengan beberapa titik tujuan; rute dan ketersediaan perlu dikonfirmasi.",
+    "details": [
+      { "label": "Transmisi", "value": "NEEDS_CONFIGURATION" },
+      { "label": "Fasilitas", "value": "NEEDS_CONFIGURATION" }
+    ],
+    "status_note": "Model dan kapasitas berasal dari konfigurasi Banjarmasin yang sudah ada; ketersediaan unit per tanggal tetap perlu dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Konfigurasi armada Banjarmasin yang sudah ada di repository",
+        "url": "https://www.vickyrentcarnusantara.com/banjarmasin/",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "vrn-banjarmasin-hiace-premio",
+    "name": "Hiace Premio",
+    "slug": "hiace-premio",
+    "category": "vehicle",
+    "description": "Model yang tercantum pada data armada Banjarmasin yang sudah ada.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["perjalanan rombongan"],
+    "highlights": ["Van"],
+    "image": "/armada/hiace-premio.webp",
+    "alt": "Hiace Premio dari daftar armada Banjarmasin",
+    "capacity": 16,
+    "capacity_label": "14-16 penumpang",
+    "usage": "Pilihan untuk perjalanan rombongan; konfirmasikan kapasitas aktual dan barang bawaan.",
+    "details": [
+      { "label": "Transmisi", "value": "NEEDS_CONFIGURATION" },
+      { "label": "Fasilitas", "value": "NEEDS_CONFIGURATION" }
+    ],
+    "status_note": "Model dan kapasitas berasal dari konfigurasi Banjarmasin yang sudah ada; ketersediaan unit per tanggal tetap perlu dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Konfigurasi armada Banjarmasin yang sudah ada di repository",
+        "url": "https://www.vickyrentcarnusantara.com/banjarmasin/",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  }
+]

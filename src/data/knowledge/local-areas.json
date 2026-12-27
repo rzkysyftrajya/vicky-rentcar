@@ -1,0 +1,299 @@
+[
+  {
+    "id": "banjarmasin-kota-banjarmasin",
+    "name": "Kota Banjarmasin",
+    "slug": "kota-banjarmasin",
+    "category": "local-area",
+    "description": "Kota di Kalimantan Selatan yang berada di kawasan delta Sungai Martapura dekat Sungai Barito dan dikenal dengan jaringan sungainya.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah"],
+    "highlights": ["Sungai Martapura", "Sungai Barito", "Kota Seribu Sungai"],
+    "image": null,
+    "details": [],
+    "status_note": "Deskripsi geografis dan administratif bersumber dari Indonesia.travel; data batas rinci dan statistik tidak disalin ke konten ini.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-banjarmasin-utara",
+    "name": "Banjarmasin Utara",
+    "slug": "banjarmasin-utara",
+    "category": "local-area",
+    "description": "Salah satu dari lima kecamatan yang membentuk Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber mendukung nama kecamatan, bukan daftar tempat, akses, maupun karakter lingkungan rinci.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-banjarmasin-selatan",
+    "name": "Banjarmasin Selatan",
+    "slug": "banjarmasin-selatan",
+    "category": "local-area",
+    "description": "Salah satu dari lima kecamatan yang membentuk Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber mendukung nama kecamatan, bukan daftar tempat, akses, maupun karakter lingkungan rinci.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-banjarmasin-tengah",
+    "name": "Banjarmasin Tengah",
+    "slug": "banjarmasin-tengah",
+    "category": "local-area",
+    "description": "Salah satu dari lima kecamatan yang membentuk Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber mendukung nama kecamatan, bukan daftar tempat, akses, maupun karakter lingkungan rinci.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-banjarmasin-timur",
+    "name": "Banjarmasin Timur",
+    "slug": "banjarmasin-timur",
+    "category": "local-area",
+    "description": "Salah satu dari lima kecamatan yang membentuk Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber mendukung nama kecamatan, bukan daftar tempat, akses, maupun karakter lingkungan rinci.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-banjarmasin-barat",
+    "name": "Banjarmasin Barat",
+    "slug": "banjarmasin-barat",
+    "category": "local-area",
+    "description": "Salah satu dari lima kecamatan yang membentuk Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber mendukung nama kecamatan, bukan daftar tempat, akses, maupun karakter lingkungan rinci.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-bakula-kota-banjarbaru",
+    "name": "Kota Banjarbaru",
+    "slug": "kota-banjarbaru",
+    "category": "local-area",
+    "description": "Salah satu wilayah yang tercantum dalam cakupan kawasan metropolitan Banjar Bakula.",
+    "city": "Banjarbaru",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarbaru",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah sekitar"],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Entri ini menjelaskan keanggotaan kawasan Banjar Bakula saja; tidak menyatakan layanan rental atau objek wisata di kota tersebut.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-bakula-kabupaten-banjar",
+    "name": "Kabupaten Banjar",
+    "slug": "kabupaten-banjar",
+    "category": "local-area",
+    "description": "Kabupaten yang menjadi bagian kawasan metropolitan Banjar Bakula; Pasar Terapung Lok Baintan berada di wilayah kabupaten ini.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Banjar",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah sekitar"],
+    "highlights": ["Pasar Terapung Lok Baintan"],
+    "image": null,
+    "details": [],
+    "status_note": "Lokasi Lok Baintan bersumber dari profil pariwisata; akses dan wilayah layanan kendaraan harus dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-bakula-kabupaten-barito-kuala",
+    "name": "Kabupaten Barito Kuala",
+    "slug": "kabupaten-barito-kuala",
+    "category": "local-area",
+    "description": "Kabupaten di Kalimantan Selatan yang menjadi bagian kawasan metropolitan Banjar Bakula dan berbatasan dengan Kota Banjarmasin.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Barito Kuala",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah sekitar"],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Entri ini berisi konteks administratif dari sumber pariwisata, bukan daftar tempat atau pernyataan bahwa layanan rental menjangkau wilayah ini.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-bakula-kabupaten-tanah-laut",
+    "name": "Kabupaten Tanah Laut",
+    "slug": "kabupaten-tanah-laut",
+    "category": "local-area",
+    "description": "Kabupaten yang tercantum sebagai bagian kawasan metropolitan Banjar Bakula.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Tanah Laut",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah sekitar"],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Entri ini menjelaskan keanggotaan kawasan Banjar Bakula saja; tidak menyatakan layanan rental atau daftar destinasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-bakula-kabupaten-tapin",
+    "name": "Kabupaten Tapin",
+    "slug": "kabupaten-tapin",
+    "category": "local-area",
+    "description": "Kabupaten yang tercantum sebagai bagian kawasan metropolitan Banjar Bakula.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Tapin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["konteks wilayah sekitar"],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Entri ini menjelaskan keanggotaan kawasan Banjar Bakula saja; tidak menyatakan layanan rental atau daftar destinasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  }
+]

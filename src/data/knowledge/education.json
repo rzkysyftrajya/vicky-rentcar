@@ -1,0 +1,61 @@
+[
+  {
+    "id": "banjarmasin-uin-antasari",
+    "name": "UIN Antasari Banjarmasin",
+    "slug": "uin-antasari-banjarmasin",
+    "category": "education",
+    "description": "Perguruan tinggi Islam negeri dengan kampus di Banjarmasin dan Banjarbaru menurut situs resminya. Cocok sebagai rujukan awal bagi calon mahasiswa dan pengunjung akademik; alamat tiap kampus, daftar program yang masih aktif, jadwal penerimaan, dan akses tamu perlu diperiksa langsung.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["calon mahasiswa", "kunjungan akademik"],
+    "highlights": ["kampus di Banjarmasin", "situs resmi juga menyebut kampus di Banjarbaru"],
+    "image": null,
+    "details": [
+      { "label": "Alamat kampus", "value": "Tidak tercantum pada halaman resmi yang diperiksa." },
+      { "label": "Cakupan kampus menurut situs resmi", "value": "Banjarmasin dan Banjarbaru." }
+    ],
+    "status_note": "Keberadaan institusi dan kampus di Banjarmasin bersumber dari situs resmi universitas; alamat, layanan pengunjung, jadwal, dan program terkini perlu dicek pada kanal resmi sebelum berkunjung.",
+    "sources": [
+      {
+        "title": "Situs Resmi UIN Antasari Banjarmasin",
+        "url": "https://www.uin-antasari.ac.id/",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-politeknik-negeri-banjarmasin",
+    "name": "Politeknik Negeri Banjarmasin",
+    "slug": "politeknik-negeri-banjarmasin",
+    "category": "education",
+    "description": "Perguruan tinggi vokasi negeri yang situs resminya memuat informasi program studi dan kegiatan akademik. Relevan bagi calon mahasiswa dan mitra pendidikan; alamat kampus, daftar program aktif, penerimaan mahasiswa, dan akses pengunjung perlu dikonfirmasi melalui kanal resmi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["calon mahasiswa", "kunjungan akademik"],
+    "highlights": ["pendidikan vokasi", "program studi"],
+    "image": null,
+    "details": [
+      { "label": "Alamat kampus", "value": "Tidak tercantum pada halaman resmi yang diperiksa." }
+    ],
+    "status_note": "Identitas institusi dan kegiatan akademik didukung situs resmi yang aktif; alamat jalan, program yang masih aktif, dan layanan kunjungan belum diperiksa.",
+    "sources": [
+      {
+        "title": "Situs Resmi Politeknik Negeri Banjarmasin",
+        "url": "https://poliban.ac.id/",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  }
+]

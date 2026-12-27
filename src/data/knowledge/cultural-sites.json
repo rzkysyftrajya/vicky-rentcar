@@ -1,0 +1,58 @@
+[
+  {
+    "id": "kalimantan-selatan-sasirangan",
+    "name": "Sasirangan",
+    "slug": "sasirangan",
+    "category": "cultural-site",
+    "description": "Kain tradisional Kalimantan Selatan yang dibuat dengan teknik jelujur dan pencelupan warna.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin; lokasi pengrajin perlu dikonfirmasi",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata budaya", "mengenal kerajinan lokal"],
+    "highlights": ["kain tradisional", "teknik jelujur dan pencelupan"],
+    "image": null,
+    "details": [],
+    "status_note": "Fakta budaya bersumber dari Indonesia.travel; lokasi pengrajin, toko yang aktif, jam kunjungan, dan izin dokumentasi belum dipetakan.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjarmasin-kampung-ketupat",
+    "name": "Kampung Ketupat",
+    "slug": "kampung-ketupat",
+    "category": "cultural-site",
+    "description": "Kawasan wisata budaya di Kelurahan Sungai Baru yang dicatat SI-KUNTAW sebagai pusat produksi dan penjualan ketupat serta lokasi kegiatan seni dan acara budaya. Tempat ini relevan bagi pengunjung yang ingin mengenal tradisi kuliner Banjar; aktivitas, akses, dan jam terkini tetap perlu dikonfirmasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. Sungai Baru, Sungai Baru, Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70233",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata budaya", "wisata kuliner"],
+    "highlights": ["tradisi ketupat"],
+    "image": null,
+    "details": [
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "10.00-24.00" }
+    ],
+    "status_note": "Direktori SI-KUNTAW menyebut kawasan, alamat, kegiatan, dan jam tersebut. Aktivitas produksi/pertunjukan, akses, dan jam terkini belum dikonfirmasi sebelum kunjungan.",
+    "sources": [
+      {
+        "title": "Kampung Ketupat - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/01a0f0d7-9e61-7219-ba53-87e102d68d1e",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  }
+]

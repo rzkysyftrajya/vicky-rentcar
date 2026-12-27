@@ -1,0 +1,63 @@
+[
+  {
+    "id": "banjarmasin-taxi-kojatas",
+    "name": "Taxi Kojatas",
+    "slug": "taxi-kojatas",
+    "category": "transportation",
+    "description": "Operator taxi yang dicantumkan pada halaman transportasi publik resmi Bandara Syamsudin Noor, dengan alamat listing di Kertak Baru Ulu, Banjarmasin Tengah. Berguna sebagai titik awal mencari layanan angkutan; status operasi, nomor telepon, dan tarif perlu dikonfirmasi langsung.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. Pangeran Samudra, Kertak Baru Ulu, Banjarmasin Tengah, Kota Banjarmasin (rincian kode pos pada sumber tidak jelas)",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["mencari informasi taxi"],
+    "highlights": ["operator tercantum pada panduan transportasi bandara"],
+    "image": null,
+    "details": [
+      { "label": "Kontak pada halaman bandara (belum dikonfirmasi)", "value": "(0511) 3357060" },
+      { "label": "Tarif", "value": "Tidak disalin; halaman sumber merujuk ke gambar tarif dan menyatakan tarif dapat berubah." }
+    ],
+    "status_note": "Keberadaan listing, alamat, dan kontak berasal dari halaman resmi bandara. Listing lama tidak membuktikan operator, nomor, tarif, atau layanan bandara-ke-kota masih aktif.",
+    "sources": [
+      {
+        "title": "Transportasi Publik - Bandar Udara Internasional Syamsudin Noor",
+        "url": "https://syamsudinnoor-airport.co.id/id/transportasi-publik/index",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarbaru-banjar-taxi",
+    "name": "Banjar Taxi",
+    "slug": "banjar-taxi",
+    "category": "transportation",
+    "description": "Operator taxi yang dicantumkan pada halaman transportasi publik resmi Bandara Syamsudin Noor dengan lokasi listing di Kota Banjarbaru. Listing dapat membantu pencarian transportasi regional, tetapi cakupan rute, status operasi, kontak, dan tarif wajib dikonfirmasi langsung.",
+    "city": "Banjarbaru",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarbaru",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["mencari informasi taxi regional"],
+    "highlights": ["operator tercantum pada panduan transportasi bandara"],
+    "image": null,
+    "details": [
+      { "label": "Lokasi pada halaman bandara", "value": "Banjarbaru City, South Kalimantan" },
+      { "label": "Kontak pada halaman bandara (belum dikonfirmasi)", "value": "0813-4822-6002" },
+      { "label": "Tarif", "value": "Tidak disalin; halaman sumber menyatakan tarif dapat berubah." }
+    ],
+    "status_note": "Listing pada situs bandara tidak membuktikan layanan, kontak, tarif, atau rute masih aktif; konfirmasi langsung diperlukan.",
+    "sources": [
+      {
+        "title": "Transportasi Publik - Bandar Udara Internasional Syamsudin Noor",
+        "url": "https://syamsudinnoor-airport.co.id/id/transportasi-publik/index",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  }
+]

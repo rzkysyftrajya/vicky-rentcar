@@ -1,0 +1,192 @@
+[
+  {
+    "id": "banjarmasin-siring-martapura",
+    "name": "Siring Sungai Martapura",
+    "slug": "siring-sungai-martapura",
+    "category": "attraction",
+    "description": "Kawasan ruang publik tepi Sungai Martapura yang disebut sebagai pusat aktivitas masyarakat dan titik kegiatan susur sungai.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["jalan santai", "wisata sungai"],
+    "highlights": ["tepian Sungai Martapura", "ruang publik"],
+    "image": null,
+    "details": [],
+    "status_note": "Deskripsi kawasan bersumber dari profil pariwisata; fasilitas, akses, jam, dan kegiatan hari ini perlu dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "title": "Wisata Pasar Terapung Siring - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/wisata-pasar-terapung-siring",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-museum-wasaka",
+    "name": "Museum Wasaka",
+    "slug": "museum-wasaka",
+    "category": "attraction",
+    "description": "Museum Waja Sampai Kaputing (Museum Wasaka) membahas perjuangan rakyat Kalimantan Selatan. Direktori wisata Pemerintah Kota mencantumkan lokasinya di Sungai Jingah, Banjarmasin Utara; museum ini relevan bagi pengunjung yang mencari konteks sejarah dan budaya Banjar.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Utara",
+    "address": "Jl. Kampung Kenanga, Sungai Jingah, Banjarmasin Utara, Kota Banjarmasin, Kalimantan Selatan 70122",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sejarah", "wisata budaya"],
+    "highlights": ["sejarah Kalimantan Selatan", "Museum Waja Sampai Kaputing"],
+    "image": null,
+    "details": [],
+    "details": [
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "Senin-Kamis 08.00-16.00; Jumat 08.00-10.00" }
+    ],
+    "status_note": "Direktori SI-KUNTAW menyebut alamat dan jam tersebut. Jam, tiket, akses, hari layanan, dan status kunjungan terkini perlu dikonfirmasi sebelum datang.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "title": "Museum Waja Sampai Kaputing - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/9cfcf702-ad1d-4aa5-bb87-7e536bde7a9f",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-masjid-sultan-suriansyah",
+    "name": "Masjid Sultan Suriansyah",
+    "slug": "masjid-sultan-suriansyah",
+    "category": "attraction",
+    "description": "Masjid bersejarah di tepi Sungai Kuin yang menurut direktori wisata Pemerintah Kota dibangun sekitar 1525-1550 pada masa Sultan Suriansyah dan merupakan masjid tertua di Pulau Kalimantan. Tempat ini relevan bagi pengunjung yang tertarik pada sejarah Kesultanan Banjar dan wisata religi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Utara",
+    "address": "Jl. Kuin Utara, Kuin Utara, Banjarmasin Utara, Kota Banjarmasin, Kalimantan Selatan 70127",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sejarah", "wisata religi"],
+    "highlights": ["warisan Kesultanan Banjar", "tepi Sungai Kuin"],
+    "image": null,
+    "details": [
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "Setiap hari, 04.00-23.00" }
+    ],
+    "status_note": "Sejarah, alamat, dan jam tercantum pada SI-KUNTAW. Jadwal kunjungan aktual, aturan masuk ke area ibadah, dan akses wisatawan perlu dikonfirmasi kepada pengelola.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "title": "Masjid Sultan Suriansyah - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/9cfcf64a-b01d-494a-8e27-cc3879489f10",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-makam-sultan-suriansyah",
+    "name": "Makam Sultan Suriansyah",
+    "slug": "makam-sultan-suriansyah",
+    "category": "attraction",
+    "description": "Kompleks makam di Kuin Utara, Banjarmasin Utara, yang menurut direktori SI-KUNTAW berkaitan dengan Sultan Suriansyah, raja pertama Kerajaan Banjar yang memeluk Islam. Relevan untuk pengunjung yang mencari konteks sejarah dan ziarah; akses dan tata kunjungan perlu dikonfirmasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Utara",
+    "address": "Jl. Kuin Utara No. 220, Kuin Utara, Banjarmasin Utara, Kota Banjarmasin, Kalimantan Selatan 70124",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sejarah", "wisata religi"],
+    "highlights": ["kompleks makam bersejarah", "Kuin Utara"],
+    "image": null,
+    "details": [
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "07.00-24.00" }
+    ],
+    "status_note": "Deskripsi, alamat, dan jam disalin dari direktori wisata Pemerintah Kota; akses dan aturan kunjungan aktual belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Makam Sultan Suriansyah - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/01a13313-bae0-708d-a1f4-3982a512a469",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-kubah-basirih",
+    "name": "Kubah Basirih",
+    "slug": "kubah-basirih",
+    "category": "attraction",
+    "description": "Makam Habib Basirih di Kelurahan Basirih, Banjarmasin Barat, yang dicatat SI-KUNTAW sebagai tujuan wisata ziarah. Relevan bagi pengunjung yang tertarik pada warisan religi lokal; pengelola, aturan kunjungan, dan akses perlu dikonfirmasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Barat",
+    "address": "Jl. Keramat Basirih, Basirih, Banjarmasin Barat, Kota Banjarmasin, Kalimantan Selatan 70112",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata religi", "wisata sejarah lokal"],
+    "highlights": ["ziarah", "warisan religi lokal"],
+    "image": null,
+    "details": [
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "24 jam" }
+    ],
+    "status_note": "Lokasi, gambaran, dan jam berasal dari direktori wisata Pemerintah Kota. Jam 24 jam tidak dianggap sebagai jaminan akses; konfirmasi kepada pengelola diperlukan.",
+    "sources": [
+      {
+        "title": "Kubah Basirih - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/01a13319-0af2-7372-96c3-b8e8649f30c7",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-kubah-surgi-mufti",
+    "name": "Kubah Surgi Mufti",
+    "slug": "kubah-surgi-mufti",
+    "category": "attraction",
+    "description": "Makam ulama Haji Jamaluddin yang dikenal dengan gelar anumerta Surgi Mufti, menurut direktori wisata Pemerintah Kota. Kawasan ini relevan untuk wisata sejarah dan religi, tetapi sumber yang sama tidak konsisten menyebut kecamatan pada deskripsi dan alamatnya.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sejarah", "wisata religi"],
+    "highlights": ["makam ulama", "riwayat lokal"],
+    "image": null,
+    "details": [
+      { "label": "Wilayah pada deskripsi sumber", "value": "Kelurahan Surgi Mufti, Kecamatan Banjarmasin Utara" },
+      { "label": "Wilayah pada alamat sumber", "value": "Surgi Mufti, Kecamatan Banjarmasin Tengah" },
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "24 jam" }
+    ],
+    "status_note": "Sumber resmi kota memuat dua kecamatan yang berbeda untuk lokasi ini; alamat jalan dan wilayah administrasi rinci tidak dipublikasikan di record sampai konflik tersebut dikonfirmasi. Jam 24 jam juga perlu konfirmasi.",
+    "sources": [
+      {
+        "title": "Kubah Surgi Mufti - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/01a0f0f5-defd-739d-b759-5fccf25f614e",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  }
+]

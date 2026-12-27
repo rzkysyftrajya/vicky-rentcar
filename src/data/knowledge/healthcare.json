@@ -1,0 +1,32 @@
+[
+  {
+    "id": "banjarmasin-rsud-sultan-suriansyah",
+    "name": "RSUD Sultan Suriansyah Kota Banjarmasin",
+    "slug": "rsud-sultan-suriansyah",
+    "category": "healthcare",
+    "description": "Rumah sakit daerah Kota Banjarmasin. Pengumuman resmi menyebut Laboratorium Patologi Anatomi dan Poliklinik Bedah Orthopedi; pasien perlu mengonfirmasi layanan yang tersedia, pendaftaran, jadwal, dan alamat langsung ke rumah sakit.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["informasi fasilitas kesehatan"],
+    "highlights": ["rumah sakit daerah", "layanan yang diumumkan: patologi anatomi dan ortopedi"],
+    "image": null,
+    "details": [
+      { "label": "Layanan dalam pengumuman resmi", "value": "Laboratorium Patologi Anatomi dan Poliklinik Bedah Orthopedi; jadwal dan operasional saat ini perlu dikonfirmasi." },
+      { "label": "Alamat", "value": "Tidak tercantum pada halaman yang diperiksa." }
+    ],
+    "status_note": "Identitas rumah sakit dan pengumuman layanan bersumber dari kanal resmi RSUD. Tanggal yang tampil pada artikel (23 September 2026) berbeda dengan bulan pada jalur URL (/2026/10). Ini bukan informasi gawat darurat; alamat, nomor kontak, jam, jadwal dokter, dan ketersediaan layanan perlu dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Peresmian Laboratorium Patologi Anatomi dan Poliklinik Bedah Orthopedi - RSUD Sultan Suriansyah",
+        "url": "https://rsudss.banjarmasinkota.go.id/2026/10/peresmian-laboratorium-patologi-anatomi.html",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  }
+]

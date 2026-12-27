@@ -1,0 +1,83 @@
+[
+  {
+    "id": "banjarmasin-itinerary-susur-sungai",
+    "name": "Susur Sungai Martapura",
+    "slug": "susur-sungai-martapura",
+    "category": "itinerary",
+    "description": "DRAFT: titik awal, operator, waktu, akses, dan urutan tujuan belum diverifikasi untuk menyusun itinerary.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": ["Sungai Martapura"],
+    "image": null,
+    "details": [],
+    "status_note": "Jangan menyajikan rute, durasi, atau jadwal sebagai itinerary siap pakai sebelum diperiksa dengan operator lokal.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  },
+  {
+    "id": "banjarmasin-itinerary-pasar-terapung",
+    "name": "Kunjungan Pasar Terapung",
+    "slug": "kunjungan-pasar-terapung",
+    "category": "itinerary",
+    "description": "DRAFT: pasar yang aktif, waktu kunjungan, titik kumpul, operator, dan transportasi belum dikonfirmasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": ["Pasar Terapung Muara Kuin", "Pasar Terapung Lok Baintan"],
+    "image": null,
+    "details": [],
+    "status_note": "Lok Baintan berada di Kabupaten Banjar; jangan gabungkan dengan Kota Banjarmasin sebagai satu lokasi administratif.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  },
+  {
+    "id": "banjarmasin-itinerary-kuliner-budaya",
+    "name": "Jelajah kuliner dan budaya Banjar",
+    "slug": "jelajah-kuliner-budaya-banjar",
+    "category": "itinerary",
+    "description": "DRAFT: tempat makan aktif, lokasi kerajinan yang menerima pengunjung, dan urutan perjalanan belum dikonfirmasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": ["Soto Banjar", "Sasirangan"],
+    "image": null,
+    "details": [],
+    "status_note": "Fakta kuliner dan budaya dapat dibaca pada basis pengetahuan; itinerary komersial belum tersedia.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  }
+]

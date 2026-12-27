@@ -1,0 +1,37 @@
+[
+  {
+    "id": "banjarmasin-soto-bang-amat",
+    "name": "Soto Bang Amat",
+    "slug": "soto-bang-amat",
+    "category": "restaurant",
+    "description": "Tempat wisata kuliner Soto Banjar yang tercantum dalam direktori SI-KUNTAW milik Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Timur",
+    "address": "Jl. Banua Anyar No. 6, Benua Anyar, Banjarmasin Timur, Kota Banjarmasin, Kalimantan Selatan 70121",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": ["Soto Banjar"],
+    "image": null,
+    "details": [
+      { "label": "Kontak pada direktori", "value": "08115116164" },
+      { "label": "Jam pada direktori (belum dikonfirmasi)", "value": "Setiap hari, 09.00-21.00 WITA" }
+    ],
+    "status_note": "Direktori pemerintah mencantumkan alamat, kontak, dan jam tersebut. Status buka, nomor kontak, serta jam operasional belum dikonfirmasi langsung kepada pengelola; hubungi usaha sebelum berkunjung.",
+    "sources": [
+      {
+        "title": "Soto Bang Amat - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/show/9cfcf4d5-fd34-4900-9ab8-984f3bfa1ff2",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "title": "Daftar Wisata Kuliner - SI-KUNTAW",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/tempat-waiata-list/jenis/9cef4798-cb6d-491b-82d6-f9f36697ee85",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  }
+]

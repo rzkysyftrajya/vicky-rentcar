@@ -1,8 +1,9 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
-import { ArrowDown, Plus } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
+import { motion, useReducedMotion } from "framer-motion";
+import { ArrowRight, ChevronRight, MapPin, Plus } from "lucide-react";
 import styles from "./balikpapan-samarinda.module.css";
 import { getTravelWhatsAppUrl } from "./travel-links";
 
@@ -38,210 +39,169 @@ export default function BalikpapanSamarindaExperience() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className={styles.page}>
+    <div className={styles.optPage}>
       <main>
-        <section className={styles.hero} aria-labelledby="hero-title">
-          <motion.div className={styles.heroPlaceholder} role="img" aria-label="Placeholder visual hero kendaraan" initial={reduceMotion ? false : { scale: 1.02 }} animate={{ scale: 1 }} transition={{ duration: 1.4, ease: [0.22, 1, 0.36, 1] }}>
-            <div className={styles.heroVehicle} aria-hidden="true">
-              <span className={styles.vehicleRoof} />
-              <span className={styles.vehicleBody} />
-              <span className={styles.vehicleWheelLeft} />
-              <span className={styles.vehicleWheelRight} />
-            </div>
-            <span className={styles.heroPlaceholderLabel}>Visual utama kendaraan / 16:9</span>
-          </motion.div>
-          <div className={styles.heroRail}>
-            <span>BDP</span><i /><span>SMR</span>
-          </div>
-          <div className={styles.heroContent}>
-            <motion.p className={styles.eyebrow} initial={reduceMotion ? false : { opacity: 0, x: -18 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.25, duration: 0.7 }}>
-              Perjalanan antarkota · Kalimantan Timur
+        <section className={styles.optHero} aria-labelledby="hero-title">
+          <div className={styles.optGrid} aria-hidden="true" />
+          <Image
+            className={styles.optHeroImage}
+            src="/kalimantan/kalimantan-road.webp"
+            alt="Rute perjalanan antarkota Kalimantan Timur"
+            fill
+            priority
+            sizes="100vw"
+          />
+          <div className={styles.optHeroShade} />
+          <div className={styles.optHeroInner}>
+            <motion.p className={styles.optEyebrow} initial={reduceMotion ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2, duration: 0.7 }}>
+              Perjalanan antarkota <span>·</span> Kalimantan Timur
             </motion.p>
-            <motion.h1 id="hero-title" initial={reduceMotion ? false : { opacity: 0, y: 50, filter: "blur(12px)" }} animate={{ opacity: 1, y: 0, filter: "blur(0px)" }} transition={{ delay: 0.12, duration: 1, ease: [0.22, 1, 0.36, 1] }}>
-              Perjalanan yang <em>penuh arah.</em>
+            <motion.h1 id="hero-title" initial={reduceMotion ? false : { opacity: 0, y: 38 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}>
+              Perjalanan Balikpapan
+              <em>menuju Samarinda.</em>
             </motion.h1>
-            <motion.div className={styles.heroBottom} initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.75, duration: 0.7 }}>
-              <p>Balikpapan ↔ Samarinda.<br />Dua arah, satu perjalanan.</p>
-              <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className={styles.heroCta}>
-                Pesan via WA
+            <motion.div className={styles.optHeroBottom} initial={reduceMotion ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.55, duration: 0.7 }}>
+              <p>Untuk keluarga, agenda kerja, dan perjalanan yang membutuhkan ketepatan rute.</p>
+              <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className={styles.optPrimaryCta}>
+                Pesan perjalanan <ArrowRight size={17} aria-hidden="true" />
               </a>
             </motion.div>
           </div>
-          <a className={styles.scrollCue} href="#manifesto" aria-label="Gulir ke berikutnya">
-            <ArrowDown size={15} aria-hidden="true" />
-          </a>
+          <div className={styles.optHeroRoute} aria-label="Rute Balikpapan ke Samarinda">
+            <span><MapPin size={14} aria-hidden="true" /> BDP</span>
+            <i />
+            <span>SMR <MapPin size={14} aria-hidden="true" /></span>
+          </div>
         </section>
 
-        <section className={styles.manifesto} id="manifesto">
-          <Reveal className={styles.manifestoIndex}>
+        <div className={styles.optMarquee} aria-label="Fitur perjalanan">
+          <div className={styles.optMarqueeTrack}>
+            {[0, 1].map((copy) => (
+              <div className={styles.optMarqueeSet} key={copy} aria-hidden={copy === 1}>
+                <span>Rute dua arah</span><i>Balikpapan</i><b>↔</b><i>Samarinda</i><span>Titik penjemputan fleksibel</span><b>·</b><span>Konsultasi sebelum berangkat</span>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <section className={styles.optManifesto} id="tentang">
+          <Reveal className={styles.optSectionIndex}>
             <span>01</span><small>PERJALANAN</small>
           </Reveal>
-          <Reveal className={styles.manifestoCopy}>
-            <p className={styles.overline}>Standar yang berbeda</p>
-            <h2>Jarak seharusnya tidak pernah terasa <em>biasa.</em></h2>
+          <Reveal className={styles.optManifestoCopy}>
+            <p className={styles.optLabel}>Lebih dari sekadar menuju lokasi</p>
+            <h2>Setiap perjalanan punya <em>ritme sendiri.</em></h2>
           </Reveal>
-          <Reveal className={styles.manifestoAside} delay={0.12}>
-            <p>Perjalanan antarkota antara Balikpapan dan Samarinda. Sampaikan tanggal serta titik jemput dan tujuan untuk mengonfirmasi rincian perjalanan.</p>
-            <a className={styles.waTextCta} href={bookingUrl} target="_blank" rel="noopener noreferrer">Pesan via WA</a>
+          <Reveal className={styles.optManifestoAside} delay={0.12}>
+            <p>Atur keberangkatan, penjemputan, dan tujuan sesuai kebutuhan. Tim akan membantu mengonfirmasi rincian sebelum perjalanan disepakati.</p>
+            <Link className={styles.optTextLink} href="/balikpapan-samarinda/rute-perjalanan/">Lihat rute perjalanan <ChevronRight size={16} aria-hidden="true" /></Link>
           </Reveal>
         </section>
 
-        <section className={styles.services} id="services">
-          <Reveal className={styles.servicesImage}>
-            <div className={styles.splitPlaceholder} role="img" aria-label="Placeholder visual split layanan">
-              <span className={styles.placeholderFrame} />
-              <small>Komposisi layanan / 58:42</small>
+        <section className={styles.optRoute} id="rute">
+          <Reveal className={styles.optRouteCopy}>
+            <p className={styles.optLabel}>Rute dua arah</p>
+            <h2>Dua kota.<br /><em>Satu perjalanan.</em></h2>
+            <p>Pilih arah perjalanan yang sesuai dengan agenda Anda. Sampaikan tanggal, titik penjemputan, dan tujuan untuk mendapatkan konfirmasi rincian.</p>
+            <div className={styles.optRouteActions}>
+              <a href={intercityBookingUrl} target="_blank" rel="noopener noreferrer" className={styles.optPrimaryCta}>Pesan perjalanan <ArrowRight size={17} aria-hidden="true" /></a>
+              <Link className={styles.optOutlineCta} href="/balikpapan-samarinda/rute-perjalanan/">Rincian rute</Link>
             </div>
           </Reveal>
-          <div className={styles.servicesPanel}>
-            <Reveal>
-              <p className={styles.overline}>Layanan</p>
-              <h2>Satu rute.<br />Dua arah.</h2>
-            </Reveal>
-            <div className={styles.serviceList}>
-              {[
-                ["01", "Balikpapan → Samarinda", "Perjalanan antarkota dari Balikpapan menuju Samarinda."],
-                ["02", "Samarinda → Balikpapan", "Perjalanan antarkota dari Samarinda menuju Balikpapan."],
-                ["03", "Titik penjemputan", "Titik penjemputan disampaikan saat menghubungi tim."],
-                ["04", "Konfirmasi rincian", "Tanggal dan tujuan dibicarakan sebelum pemesanan."],
-              ].map(([number, title, text]) => (
-                <Reveal key={number}>
-                  <article>
-                    <span>{number}</span>
-                    <h3>{title}</h3>
-                    <p>{text}</p>
-                  </article>
-                </Reveal>
-              ))}
-            </div>
-            <div className={styles.infoLinkRow}>
-              <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/layanan/">
-                Detail layanan
-              </Link>
-              <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/rute-perjalanan/">
-                Lihat rute
-              </Link>
-            </div>
-          </div>
-        </section>
-
-        <section className={styles.destinations} id="destinations">
-          <div className={styles.destinationMap}>
-            <div className={styles.routeStage}>
-              <div className={styles.routeCities} aria-label="Rute transportasi Balikpapan dan Samarinda">
-                <div className={styles.cityEndpoint}>
-                  <span>Keberangkatan</span>
-                  <strong>Balikpapan</strong>
-                </div>
-                <div className={styles.routeArrow} aria-hidden="true">
-                  <i />
-                  <b>↔</b>
-                  <i />
-                </div>
-                <div className={styles.cityEndpoint}>
-                  <span>Tujuan</span>
-                  <strong>Samarinda</strong>
-                </div>
-              </div>
-              <div className={styles.routeDirections}>
-                <p><strong>Balikpapan → Samarinda</strong><span>Rute perjalanan menuju Samarinda</span></p>
-                <p><strong>Samarinda → Balikpapan</strong><span>Rute perjalanan menuju Balikpapan</span></p>
-              </div>
-            </div>
-            <span className={styles.mapLabel}>Placeholder visual rute antarkota</span>
-          </div>
-          <Reveal className={styles.destinationCopy}>
-            <p className={styles.overline}>Balikpapan ↔ Samarinda</p>
-            <h2>Dua kota.<br /><em>Dua arah.</em></h2>
-            <p>Perjalanan antarkota Balikpapan–Samarinda dan Samarinda–Balikpapan. Tanggal, titik penjemputan, dan tujuan dikonfirmasi saat menghubungi tim.</p>
-            <ul className={styles.routeFeatures}>
-              <li>Pilih arah perjalanan yang direncanakan</li>
-              <li>Sampaikan tanggal dan titik penjemputan</li>
-              <li>Konfirmasi tujuan dan rincian sebelum pemesanan</li>
-            </ul>
-            <a className={styles.waTextCta} href={intercityBookingUrl} target="_blank" rel="noopener noreferrer">Pesan Perjalanan Balikpapan – Samarinda</a>
-            <div className={styles.infoLinkRow}>
-              <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/rute-perjalanan/">
-                Rincian rute perjalanan
-              </Link>
+          <Reveal className={styles.optRouteVisual} delay={0.1}>
+            <Image src="/kalimantan/balikpapan-ikn.webp" alt="Pemandangan kota Balikpapan dan rute menuju IKN" fill sizes="(max-width: 900px) 100vw, 58vw" />
+            <div className={styles.optRouteOverlay}>
+              <span>Keberangkatan</span>
+              <strong>Balikpapan</strong>
+              <i />
+              <strong>Samarinda</strong>
+              <span>Tujuan</span>
             </div>
           </Reveal>
         </section>
 
-        <section className={styles.fleet} id="fleet">
-          <Reveal className={styles.fleetCopy}>
-            <p className={styles.overline}>Armada</p>
-            <h2>Rincian kendaraan<br /><em>saat konsultasi.</em></h2>
-            <p>Informasi kendaraan dan ketersediaan dikonfirmasi untuk tanggal serta arah perjalanan yang dipilih.</p>
-            <a className={styles.waTextCta} href={bookingUrl} target="_blank" rel="noopener noreferrer">
-              Hubungi Kami
-            </a>
-            <div className={styles.infoLinkRow}>
-              <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/armada/">
-                Informasi armada
-              </Link>
-            </div>
+        <section className={styles.optServices} id="layanan">
+          <Reveal className={styles.optServicesHead}>
+            <p className={styles.optLabel}>Pilihan layanan</p>
+            <h2>Untuk kebutuhan yang <em>berbeda.</em></h2>
           </Reveal>
-          <div className={styles.fleetPlaceholder} role="img" aria-label="Placeholder visual kendaraan">
-            <span className={styles.fleetPlaceholderLabel}>Placeholder visual kendaraan</span>
-          </div>
-        </section>
-
-        <section className={styles.process} id="process">
-          <Reveal className={styles.processTitle}>
-            <p className={styles.overline}>Pemesanan</p>
-            <h2>Praktis dari<br />awal.</h2>
-          </Reveal>
-          <div className={styles.processSteps}>
+          <div className={styles.optServiceGrid}>
             {[
-              ["1", "Tentukan", "Pilih arah perjalanan."],
-              ["2", "Hubungi", "Sampaikan tanggal dan titik jemput."],
-              ["3", "Konfirmasi", "Bicarakan rincian perjalanan."],
-              ["4", "Berangkat", "Ikuti kesepakatan perjalanan."],
+              ["01", "Perjalanan keluarga", "Perjalanan lebih nyaman untuk keluarga dengan ruang dan ketersediaan kendaraan yang sesuai."],
+              ["02", "Agenda bisnis", "Atur waktu berangkat dan tujuan dengan koordinasi yang jelas sebelum perjalanan."],
+              ["03", "Antar jemput", "Sampaikan lokasi penjemputan dan tujuan agar rute dapat dikonfirmasi."],
+              ["04", "Perjalanan dua arah", "Tersedia untuk rute Balikpapan–Samarinda maupun arah sebaliknya."],
             ].map(([number, title, text]) => (
-              <Reveal key={number}>
-                <article>
-                  <span>{number}</span><h3>{title}</h3><p>{text}</p>
-                </article>
+              <Reveal className={styles.optServiceCard} key={number}>
+                <span>{number}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+                <Link href="/balikpapan-samarinda/layanan/" aria-label={`Lihat ${title}`}><ArrowRight size={18} aria-hidden="true" /></Link>
               </Reveal>
             ))}
           </div>
-          <div className={styles.infoLinkRow}>
-            <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/proses-pemesanan/">
-              Lihat proses pemesanan
-            </Link>
-          </div>
         </section>
 
-        <section className={styles.faq} id="faq">
-          <Reveal className={styles.faqTitle}>
-            <p className={styles.overline}>Pertanyaan</p>
-            <h2>Sebelum<br />berangkat.</h2>
+        <section className={styles.optFleet} id="armada">
+          <Reveal className={styles.optFleetCopy}>
+            <p className={styles.optLabel}>Armada & ketersediaan</p>
+            <h2>Kendaraan yang pas,<br /><em>bukan asal ada.</em></h2>
+            <p>Pilihan kendaraan dikonfirmasi berdasarkan jumlah penumpang, tujuan, dan tanggal perjalanan.</p>
+            <div className={styles.optRouteActions}>
+              <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className={styles.optLightCta}>Hubungi kami <ArrowRight size={17} aria-hidden="true" /></a>
+              <Link className={styles.optDarkOutlineCta} href="/balikpapan-samarinda/armada/">Lihat armada</Link>
+            </div>
           </Reveal>
-          <div className={styles.faqList}>
+          <Reveal className={styles.optFleetVisual} delay={0.1}>
+            <Image src="/kalimantan/hero-section-armada.webp" alt="Pilihan armada Vicky Rentcar Kalimantan" fill sizes="(max-width: 900px) 100vw, 46vw" />
+          </Reveal>
+        </section>
+
+        <section className={styles.optProcess} id="proses">
+          <Reveal className={styles.optProcessHead}>
+            <p className={styles.optLabel}>Cara pemesanan</p>
+            <h2>Empat langkah.<br />Tanpa ribet.</h2>
+          </Reveal>
+          <div className={styles.optProcessGrid}>
+            {[
+              ["1", "Tentukan arah", "Pilih Balikpapan–Samarinda atau arah sebaliknya."],
+              ["2", "Sampaikan jadwal", "Berikan tanggal, titik jemput, dan tujuan."],
+              ["3", "Konfirmasi rincian", "Tim mengonfirmasi kendaraan dan detail perjalanan."],
+              ["4", "Siap berangkat", "Ikuti kesepakatan perjalanan yang telah dikonfirmasi."],
+            ].map(([number, title, text]) => (
+              <Reveal className={styles.optProcessCard} key={number}>
+                <span>{number}</span>
+                <h3>{title}</h3>
+                <p>{text}</p>
+              </Reveal>
+            ))}
+          </div>
+          <Link className={styles.optTextLink} href="/balikpapan-samarinda/proses-pemesanan/">Lihat proses pemesanan <ChevronRight size={16} aria-hidden="true" /></Link>
+        </section>
+
+        <section className={styles.optFaq} id="faq">
+          <Reveal className={styles.optFaqHead}>
+            <p className={styles.optLabel}>Pertanyaan</p>
+            <h2>Sebelum<br /><em>berangkat.</em></h2>
+          </Reveal>
+          <div className={styles.optFaqList}>
             {faqs.map(([question, answer]) => (
               <details key={question}>
                 <summary>{question}<Plus size={18} aria-hidden="true" /></summary>
                 <p>{answer}</p>
               </details>
             ))}
-          </div>
-          <div className={styles.infoLinkRow}>
-            <Link className={styles.infoSecondaryLink} href="/balikpapan-samarinda/faq/">
-              Baca FAQ perjalanan
-            </Link>
+            <Link className={styles.optTextLink} href="/balikpapan-samarinda/faq/">Baca semua FAQ <ChevronRight size={16} aria-hidden="true" /></Link>
           </div>
         </section>
 
-        <section className={styles.closing}>
-          <div className={styles.closingPlaceholder} role="img" aria-label="Placeholder visual penutup perjalanan">
-            <span className={styles.closingHorizon} aria-hidden="true" />
-            <small>Visual penutup kendaraan / 16:7</small>
-          </div>
-          <Reveal className={styles.closingCopy}>
+        <section className={styles.optClosing}>
+          <Image src="/kalimantan/bukan-cuma-soal-sampai-tujuan.webp" alt="Perjalanan Vicky Rentcar melewati lanskap Kalimantan" fill sizes="100vw" />
+          <div className={styles.optClosingShade} />
+          <Reveal className={styles.optClosingCopy}>
             <p>Balikpapan ↔ Samarinda</p>
-            <h2>Rencanakan<br />perjalanan berikutnya.</h2>
-            <a className={styles.closingWaCta} href={bookingUrl} target="_blank" rel="noopener noreferrer">Pesan via WA</a>
+            <h2>Rencanakan perjalanan berikutnya.</h2>
+            <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className={styles.optLightCta}>Pesan via WhatsApp <ArrowRight size={17} aria-hidden="true" /></a>
           </Reveal>
         </section>
       </main>

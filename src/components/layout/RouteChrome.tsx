@@ -192,8 +192,13 @@ export function RouteNavbar() {
   const isBalikpapanSamarindaRoute =
     pathname === "/balikpapan-samarinda" ||
     pathname?.startsWith("/balikpapan-samarinda/");
+  const isBanjarmasinRoute =
+    pathname === "/banjarmasin" || pathname?.startsWith("/banjarmasin/");
 
-  return isSemarangRoute || isResizableNavbarDemo || isBalikpapanSamarindaRoute
+  return isSemarangRoute ||
+    isResizableNavbarDemo ||
+    isBalikpapanSamarindaRoute ||
+    isBanjarmasinRoute
     ? null
     : <Navbar />;
 }
@@ -202,6 +207,8 @@ export function RouteFooter() {
   const pathname = usePathname();
   const isSemarangRoute = pathname === "/semarang" || pathname?.startsWith("/semarang/");
   const isResizableNavbarDemo = pathname === "/resizable-navbar-demo";
+  const isBanjarmasinRoute =
+    pathname === "/banjarmasin" || pathname?.startsWith("/banjarmasin/");
 
-  return isSemarangRoute || isResizableNavbarDemo ? null : <Footer />;
+  return isSemarangRoute || isResizableNavbarDemo || isBanjarmasinRoute ? null : <Footer />;
 }

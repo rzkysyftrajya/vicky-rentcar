@@ -532,47 +532,6 @@
     ]
   },
   {
-    "slug": "banjarmasin",
-    "city": "Banjarmasin",
-    "title": "Sewa Mobil Banjarmasin - Rental Murah Lepas Kunci & Sopir | PT.VRN",
-    "description": "Rental mobil Banjarmasin murah untuk bisnis, wisata Pasar Terapung, dan perjalanan Kalimantan Selatan.",
-    "highlights": [
-      "Dengan Sopir",
-      "Lepas Kunci",
-      "Antar Jemput Bandara Syamsudin Noor"
-    ],
-    "cars": [
-      {
-        "name": "Avanza",
-        "image": "/armada/toyota-all-new-avanza.webp",
-        "alt": "Sewa Avanza Banjarmasin",
-        "type": "MPV, 7 Penumpang"
-      },
-      {
-        "name": "Innova Reborn",
-        "image": "/armada/innova-reborn.webp",
-        "alt": "Sewa Innova Banjarmasin",
-        "type": "MPV, 7 Penumpang"
-      },
-      {
-        "name": "Hiace Premio",
-        "image": "/armada/hiace-premio.webp",
-        "alt": "Sewa Hiace Banjarmasin",
-        "type": "Van, 14-16 Penumpang"
-      }
-    ],
-    "faq": [
-      {
-        "q": "Apakah bisa sewa mobil untuk wisata Pasar Terapung?",
-        "a": "Ya, tersedia dengan sopir lokal berpengalaman."
-      },
-      {
-        "q": "Apakah tersedia antar jemput bandara?",
-        "a": "Tersedia 24 jam ke/dari Bandara Syamsudin Noor."
-      }
-    ]
-  },
-  {
     "slug": "malang",
     "city": "Malang",
     "title": "Sewa Mobil Malang - Rental Murah Lepas Kunci & Sopir | PT.VRN",

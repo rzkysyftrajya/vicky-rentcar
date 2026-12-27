@@ -4,22 +4,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { getTravelWhatsAppUrl } from "./travel-links";
 import styles from "./balikpapan-samarinda.module.css";
 
 const homePath = "/balikpapan-samarinda/";
 
 const links = [
-  { label: "Rute Perjalanan", href: "/balikpapan-samarinda/rute-perjalanan/" },
   { label: "Armada", href: "/balikpapan-samarinda/armada/" },
+  { label: "Layanan", href: "/balikpapan-samarinda/layanan/" },
+  { label: "Tentang Kami", href: "/about/" },
+  { label: "Galeri", href: "/gallery/" },
+  { label: "Rute Perjalanan", href: "/balikpapan-samarinda/rute-perjalanan/" },
   { label: "FAQ", href: "/balikpapan-samarinda/faq/" },
-] as const;
-
-const serviceLinks = [
-  { label: "Layanan Antarkota", href: "/balikpapan-samarinda/layanan/" },
-  { label: "Rute Dua Arah", href: "/balikpapan-samarinda/rute-perjalanan/" },
-  { label: "Proses Pemesanan", href: "/balikpapan-samarinda/proses-pemesanan/" },
 ] as const;
 
 const contactUrl = getTravelWhatsAppUrl(
@@ -39,20 +36,14 @@ function isActivePath(pathname: string, href: string) {
 export default function BalikpapanSamarindaNavbar() {
   const pathname = usePathname();
   const currentPath = normalizedPath(pathname);
-  const servicesActive = serviceLinks.some(({ href }) =>
-    isActivePath(currentPath, href)
-  );
   const [menuOpen, setMenuOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
 
   useEffect(() => {
     setMenuOpen(false);
-    setServicesOpen(false);
   }, [pathname]);
 
   const closeNavigation = () => {
     setMenuOpen(false);
-    setServicesOpen(false);
   };
 
   return (
@@ -103,37 +94,6 @@ export default function BalikpapanSamarindaNavbar() {
         >
           Beranda
         </Link>
-
-        <div className={styles.travelDropdown}>
-          <button
-            className={`${styles.travelDropdownToggle} ${servicesActive ? styles.travelNavLinkActive : ""}`}
-            type="button"
-            aria-expanded={servicesOpen}
-            aria-controls="travel-services-menu"
-            onClick={() => setServicesOpen((open) => !open)}
-          >
-            Layanan
-            <ChevronDown size={15} aria-hidden="true" />
-          </button>
-          {servicesOpen && (
-            <div className={styles.travelDropdownMenu} id="travel-services-menu">
-              {serviceLinks.map(({ label, href }) => {
-                const active = isActivePath(currentPath, href);
-                return (
-                  <Link
-                    key={href}
-                    href={href}
-                    aria-current={active ? "page" : undefined}
-                    className={active ? styles.travelNavLinkActive : undefined}
-                    onClick={closeNavigation}
-                  >
-                    {label}
-                  </Link>
-                );
-              })}
-            </div>
-          )}
-        </div>
 
         {links.map(({ label, href }) => {
           const active = isActivePath(currentPath, href);

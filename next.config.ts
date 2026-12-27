@@ -60,6 +60,11 @@ const nextConfig: NextConfig = {
         destination: "/kebijakan-privasi/",
         permanent: true,
       },
+      {
+        source: "/jelajahi-banjarmasin",
+        destination: "/banjarmasin/jelajahi/",
+        permanent: true,
+      },
     ];
   },
 

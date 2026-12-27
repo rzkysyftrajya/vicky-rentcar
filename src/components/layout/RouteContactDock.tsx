@@ -25,6 +25,8 @@ const dockItems = [
 export default function RouteContactDock() {
   const pathname = usePathname();
   const isSemarangRoute = pathname === "/semarang" || pathname?.startsWith("/semarang/");
+  const isBanjarmasinRoute =
+    pathname === "/banjarmasin" || pathname?.startsWith("/banjarmasin/");
   const isResizableNavbarDemo = pathname === "/resizable-navbar-demo";
   const isSurabayaLanding =
     pathname?.replace(/\/+$/, "") === "/rental-mobil-surabaya";
@@ -32,7 +34,7 @@ export default function RouteContactDock() {
     ? dockItems.filter((item) => item.title !== "WhatsApp")
     : dockItems;
 
-  if (isSemarangRoute || isResizableNavbarDemo) return null;
+  if (isSemarangRoute || isBanjarmasinRoute || isResizableNavbarDemo) return null;
 
   return (
     <div id="global-route-contact-dock" className="fixed bottom-4 left-4 z-50">

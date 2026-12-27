@@ -82,7 +82,6 @@ const structuredData = {
     postalCode: "20371",
     addressCountry: "ID",
   },
-  priceRange: "$$",
   hasMap: "Https://maps.app.goo.gl/bXqcSpsHzM4TH6iHA",
   openingHoursSpecification: [
     {

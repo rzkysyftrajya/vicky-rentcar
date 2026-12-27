@@ -1,0 +1,12 @@
+{
+  "name": "vicky-rentcar-nlu-research",
+  "private": true,
+  "scripts": {
+    "import:massive": "node src/import-massive.mjs",
+    "prepare": "node src/prepare-corpus.mjs",
+    "split": "node src/split-corpus.mjs",
+    "augment": "node src/augment-train.mjs",
+    "evaluate:massive": "node src/evaluate-massive.mjs",
+    "test": "node --test src/pipeline.test.mjs"
+  }
+}

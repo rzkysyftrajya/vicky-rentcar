@@ -1,0 +1,240 @@
+[
+  {
+    "id": "banjarmasin-soto-banjar",
+    "name": "Soto Banjar",
+    "slug": "soto-banjar",
+    "category": "food",
+    "description": "Soto ayam berempah yang diasosiasikan dengan Banjarmasin dan budaya kuliner Banjar.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner", "sarapan"],
+    "highlights": ["kuliner Banjar", "hidangan berkuah"],
+    "image": null,
+    "origin_label": "Khas Banjarmasin menurut sumber pariwisata nasional.",
+    "details": [
+      { "label": "Bahan yang disebut sumber", "value": "Ayam dan rempah seperti kayu manis, cengkeh, dan kapulaga." },
+      { "label": "Penyajian yang disebut sumber", "value": "Dapat disajikan dengan ketupat, perkedel, dan pelengkap lain." }
+    ],
+    "status_note": "Informasi hidangan bersumber dari Indonesia.travel; catatan ini bukan rekomendasi usaha atau jaminan ketersediaan menu.",
+    "sources": [
+      {
+        "title": "Soto Banjar - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/soto-banjar",
+        "checked_at": "2026-12-28"
+      },
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "kandangan-ketupat-kandangan",
+    "name": "Ketupat Kandangan",
+    "slug": "ketupat-kandangan",
+    "category": "food",
+    "description": "Hidangan khas yang berasal dari Kandangan, Hulu Sungai Selatan, bukan dari Kota Banjarmasin.",
+    "city": "Kandangan",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Hulu Sungai Selatan",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner regional"],
+    "highlights": ["asal Kandangan", "hidangan Banjar"],
+    "image": null,
+    "origin_label": "Kandangan, Kabupaten Hulu Sungai Selatan.",
+    "details": [
+      { "label": "Bahan yang disebut sumber", "value": "Ketupat, kuah santan, dan ikan haruan panggang." },
+      { "label": "Karakter yang disebut sumber", "value": "Kuah gurih dengan rempah dan ikan haruan." }
+    ],
+    "status_note": "Ditampilkan sebagai kuliner Kalimantan Selatan dengan asal daerah yang dibedakan dari Banjarmasin.",
+    "sources": [
+      {
+        "title": "Ketupat Kandangan - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/ketupat-kandangan",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "kalimantan-selatan-bingka-banjar",
+    "name": "Bingka Banjar",
+    "slug": "bingka-banjar",
+    "category": "food",
+    "description": "Kue tradisional Banjar yang disebut dalam panduan kuliner Banjarmasin dan Kalimantan Selatan.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner", "oleh-oleh"],
+    "highlights": ["kue tradisional Banjar"],
+    "image": null,
+    "origin_label": "Kuliner Banjar; sumber yang digunakan tidak menetapkan satu lokasi usaha.",
+    "details": [
+      { "label": "Bahan yang disebut sumber", "value": "Tepung, telur, santan, dan gula." }
+    ],
+    "status_note": "Asal penjual, varian, dan ketersediaan produk di Banjarmasin belum dipetakan.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "kalimantan-selatan-patin-baubar",
+    "name": "Patin Baubar",
+    "slug": "patin-baubar",
+    "category": "food",
+    "description": "Hidangan ikan patin yang dicatat sebagai bagian dari kuliner Kalimantan Selatan.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner regional"],
+    "highlights": ["olahan ikan patin"],
+    "image": null,
+    "origin_label": "Kalimantan Selatan; sumber tidak menyatakan hidangan ini eksklusif berasal dari Kota Banjarmasin.",
+    "details": [],
+    "status_note": "Rincian bahan, teknik memasak, dan tempat yang menyajikannya belum cukup terverifikasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "kalimantan-selatan-gangan-humbut",
+    "name": "Gangan Humbut",
+    "slug": "gangan-humbut",
+    "category": "food",
+    "description": "Sayur tradisional yang disebut dalam profil kuliner Banjarmasin dan Kalimantan Selatan.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner regional"],
+    "highlights": ["umbut kelapa", "kuah santan"],
+    "image": null,
+    "origin_label": "Kuliner regional Kalimantan Selatan; lokasi asal spesifik belum dipastikan.",
+    "details": [
+      { "label": "Bahan yang disebut sumber", "value": "Umbut kelapa dan kuah santan berbumbu." }
+    ],
+    "status_note": "Sumber mendukung deskripsi bahan umum, bukan klaim bahwa hidangan ini eksklusif berasal dari Kota Banjarmasin.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "kalimantan-selatan-haruan-masak-habang",
+    "name": "Haruan Masak Habang",
+    "slug": "haruan-masak-habang",
+    "category": "food",
+    "description": "Olahan ikan haruan dengan masak habang yang disebut sebagai lauk nasi kuning khas Kalimantan Selatan.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner regional", "sarapan"],
+    "highlights": ["ikan haruan", "masak habang"],
+    "image": null,
+    "origin_label": "Kuliner Kalimantan Selatan; sumber tidak menetapkan satu kota asal.",
+    "details": [
+      { "label": "Penyajian yang disebut sumber", "value": "Nasi kuning dengan lauk ikan haruan masak habang." }
+    ],
+    "status_note": "Ketersediaan menu pada tempat makan tertentu belum diverifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Khas Kalimantan Selatan - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/kuliner-khas-kalimantan-selatan-ini-pantang-dilewatkan",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "banjar-mie-bancir",
+    "name": "Mie Bancir",
+    "slug": "mie-bancir",
+    "category": "food",
+    "description": "Hidangan mie Banjar; sumber pariwisata menjelaskan kata 'bancir' merujuk pada hidangan berkuah.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata kuliner"],
+    "highlights": ["mie Banjar", "kuah kental"],
+    "image": null,
+    "origin_label": "Kuliner Banjar yang dikaitkan dengan Banjarmasin oleh sumber pariwisata nasional.",
+    "details": [
+      { "label": "Karakter yang disebut sumber", "value": "Kuah kental dengan perpaduan rasa gurih dan manis." },
+      { "label": "Pelengkap yang disebut sumber", "value": "Ayam suwir, telur rebus, bawang goreng, dan daun bawang." }
+    ],
+    "status_note": "Artikel membahas hidangan, bukan status operasional atau alamat penjual tertentu.",
+    "sources": [
+      {
+        "title": "Mie Bancir Agus Sasirangan - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/travel-ideas/gastronomy/mie-bancir-agus-sasirangan",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": "2026-12-28",
+    "verification_status": "VERIFIED"
+  },
+  {
+    "id": "gambut-nasi-itik-gambut",
+    "name": "Nasi Itik Gambut",
+    "slug": "nasi-itik-gambut",
+    "category": "food",
+    "description": "DRAFT: belum ditemukan sumber primer yang cukup untuk memastikan asal, bahan, serta konteks geografis hidangan ini.",
+    "city": null,
+    "region": null,
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "origin_label": null,
+    "details": [],
+    "status_note": "Jangan tampilkan sebagai fakta atau rekomendasi sebelum sumber dan asal wilayah diverifikasi.",
+    "sources": [],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  }
+]

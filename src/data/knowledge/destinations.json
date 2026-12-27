@@ -1,0 +1,83 @@
+[
+  {
+    "id": "banjarmasin-pasar-terapung-muara-kuin-destination",
+    "name": "Pasar Terapung Muara Kuin",
+    "slug": "pasar-terapung-muara-kuin",
+    "category": "destination",
+    "description": "Ikon wisata sungai Banjarmasin dengan aktivitas perdagangan tradisional menggunakan jukung.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kota Banjarmasin; titik akses perlu dikonfirmasi",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sungai", "wisata budaya"],
+    "highlights": ["pasar terapung", "jukung"],
+    "image": null,
+    "details": [],
+    "status_note": "Sumber pariwisata menggambarkan tradisi pasar. Jadwal, keberangkatan, perahu, dan status operasional saat ini belum diverifikasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "kabupaten-banjar-pasar-terapung-lok-baintan",
+    "name": "Pasar Terapung Lok Baintan",
+    "slug": "pasar-terapung-lok-baintan",
+    "category": "destination",
+    "description": "Pasar terapung di Kabupaten Banjar yang menjadi bagian dari kawasan Banjar Bakula dan kerap dikunjungi dari Banjarmasin.",
+    "city": "Lok Baintan",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Banjar",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": ["wisata sungai", "wisata budaya"],
+    "highlights": ["pasar terapung", "perdagangan hasil pertanian dari perahu"],
+    "image": null,
+    "details": [],
+    "status_note": "Lok Baintan berada di Kabupaten Banjar, bukan Kota Banjarmasin. Sumber tidak mengonfirmasi jadwal terkini, titik keberangkatan, durasi, atau akses.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjar-bakula-barito-kuala-destinations",
+    "name": "Destinasi Kabupaten Barito Kuala",
+    "slug": "destinasi-barito-kuala",
+    "category": "destination",
+    "description": "DRAFT: tempat wisata, akses, status operasional, dan sumber primer untuk Kabupaten Barito Kuala belum dipetakan.",
+    "city": null,
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Kabupaten Barito Kuala",
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [],
+    "status_note": "Wilayah ini tercantum sebagai bagian Banjar Bakula pada sumber pariwisata; entri destinasi individual menunggu verifikasi sumber.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  }
+]

@@ -1,0 +1,448 @@
+[
+  {
+    "id": "banjarmasin-hotel-49-guest-house",
+    "name": "49 Guest House",
+    "slug": "49-guest-house",
+    "category": "hotel",
+    "description": "Penginapan yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Timur",
+    "address": "Jl. Veteran Sungai Bilu No. 29, Kuripan, Banjarmasin Timur",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0852-7777-4949" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-golden-tulip-galaxy",
+    "name": "Golden Tulip Galaxy",
+    "slug": "golden-tulip-galaxy",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin",
+    "address": "Jl. Ahmad Yani No. 138 Km 2,5, Banjarmasin",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [{ "label": "Kategori pada direktori", "value": "Bintang 4" }],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-save-hotel",
+    "name": "Save Hotel",
+    "slug": "save-hotel",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Sei Lulut",
+    "address": "Jl. Pramuka Km. 6 Rt. 20, Sei Lulut",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 1" },
+      { "label": "Kontak pada direktori", "value": "81250507913" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-wisata-hotel",
+    "name": "Wisata Hotel",
+    "slug": "wisata-hotel",
+    "category": "hotel",
+    "description": "Penginapan yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Utara",
+    "address": "Jl. Brigjen H. Hasan Basri No. 70, Banjarmasin Utara",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0813-4822-3928" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-zuri-express",
+    "name": "Hotel Zuri Express",
+    "slug": "hotel-zuri-express",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin",
+    "address": "Jl. A. Yani Km 6 No. 9, Banjarmasin",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 3" },
+      { "label": "Kontak pada direktori", "value": "0813-3999-9218" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-rattan-inn",
+    "name": "Rattan-Inn",
+    "slug": "rattan-inn",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Selatan",
+    "address": "Jl. A. Yani Km 5, RW 7, Pemurus Dalam, Banjarmasin Selatan",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 4" },
+      { "label": "Kontak pada direktori", "value": "(0511) 3267-799" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-pyramid-suite-hotel",
+    "name": "Pyramid Suite Hotel BJM",
+    "slug": "pyramid-suite-hotel",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Antasan Besar",
+    "address": "Jl. Skip Lama No. 8, Kel. Antasan Besar",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 4" },
+      { "label": "Kontak pada direktori", "value": "511677555" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-edotel-smkn-4",
+    "name": "Edotel SMKN 4 BJM",
+    "slug": "edotel-smkn-4-bjm",
+    "category": "hotel",
+    "description": "Penginapan yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Utara",
+    "address": "Sungai Miai, Banjarmasin Utara",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0852-4875-0115" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-permata",
+    "name": "Hotel Permata",
+    "slug": "hotel-permata",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Timur",
+    "address": "Jl. A. Yani Km. 1 No. 186 RT. 1, Sungai Bilu, Banjarmasin Timur",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kontak pada direktori", "value": "0813-4822-3928" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-alibaba",
+    "name": "Hotel Alibaba",
+    "slug": "hotel-alibaba",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. H. Djok Mentaya, Kertak Baru Ilir, Banjarmasin Tengah",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0811-5184-843" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-fave-hotel-ay",
+    "name": "Fave Hotel A.Yani",
+    "slug": "fave-hotel-a-yani",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. Ahmad Yani No. Km. 2 No. 35, Sungai Baru, Banjarmasin Tengah",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 2" },
+      { "label": "Kontak pada direktori", "value": "5116742777" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-pop-hotel",
+    "name": "Pop Hotel Banjarmasin",
+    "slug": "pop-hotel-banjarmasin",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. H. Djok Mentaya No. 50, Kertak Baru Ilir, Banjarmasin Tengah",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Bintang 2" },
+      { "label": "Kontak pada direktori", "value": "0822-5407-7757" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-karunia-syariah",
+    "name": "Karunia Syariah Guest House",
+    "slug": "karunia-syariah-guest-house",
+    "category": "hotel",
+    "description": "Penginapan yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Timur",
+    "address": "Jl. Dharma Bakti 4 No. 5A, RT. 18/RW. 002, Pemurus Luar, Banjarmasin Timur",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0823-5311-9128" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-katamso",
+    "name": "Hotel Katamso",
+    "slug": "hotel-katamso",
+    "category": "hotel",
+    "description": "Hotel yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. Brigadir Jenderal Katamso No. 23, Kertak Baru Ilir, Banjarmasin Tengah",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0813-5190-0881" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  },
+  {
+    "id": "banjarmasin-hotel-gondola-inn",
+    "name": "Gondola INN",
+    "slug": "gondola-inn",
+    "category": "hotel",
+    "description": "Penginapan yang tercantum pada direktori SI-KUNTAW Pemerintah Kota Banjarmasin.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": "Banjarmasin Tengah",
+    "address": "Jl. Lambung Mangkurat No. 19 B, Kertak Baru Ilir, Banjarmasin Tengah",
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": [],
+    "image": null,
+    "details": [
+      { "label": "Kategori pada direktori", "value": "Non Bintang" },
+      { "label": "Kontak pada direktori", "value": "0821-5357-4447" }
+    ],
+    "status_note": "Informasi disalin dari direktori pemerintah kota; status operasional, kontak, fasilitas, dan ketersediaan kamar belum dikonfirmasi langsung.",
+    "sources": [
+      {
+        "title": "Daftar Hotel dan Penginapan - SI-KUNTAW, Pemerintah Kota Banjarmasin",
+        "url": "https://sikuntaw.banjarmasinkota.go.id/hotel-list",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "NEEDS_VERIFICATION"
+  }
+]

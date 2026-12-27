@@ -1,0 +1,29 @@
+[
+  {
+    "id": "banjarmasin-sasirangan-shopping",
+    "name": "Belanja kain Sasirangan dan kerajinan lokal",
+    "slug": "sasirangan-dan-kerajinan-lokal",
+    "category": "shopping",
+    "description": "DRAFT: direktori toko, pengrajin yang menerima kunjungan, alamat, jam, dan informasi produk belum diverifikasi.",
+    "city": "Banjarmasin",
+    "region": "Kalimantan Selatan",
+    "administrative_area": null,
+    "address": null,
+    "coordinates": null,
+    "facilities": [],
+    "recommended_for": [],
+    "highlights": ["kain Sasirangan"],
+    "image": null,
+    "details": [],
+    "status_note": "Jangan merekomendasikan penjual atau lokasi sebelum kontak, aktivitas usaha, jam, dan izin kunjungan dikonfirmasi.",
+    "sources": [
+      {
+        "title": "Profil Banjarmasin - Indonesia.travel",
+        "url": "https://www.indonesia.travel/id/id/destination/kalimantan/south-kalimantan/banjarmasin",
+        "checked_at": "2026-12-28"
+      }
+    ],
+    "last_verified": null,
+    "verification_status": "DRAFT"
+  }
+]
