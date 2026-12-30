@@ -6,7 +6,8 @@ import {
   banjarmasinBookingUrl,
   createBanjarmasinBookingUrl,
 } from "./banjarmasin-links";
-import { banjarmasinVehicles } from "@/data/knowledge/vehicles";
+import { banjarmasinFleet } from "./banjarmasin-fleet";
+import { banjarmasinGalleryImages } from "./banjarmasin-gallery";
 import styles from "./banjarmasin.module.css";
 
 const servicePaths = {
@@ -180,7 +181,7 @@ export function BanjarmasinFleetPage() {
       <PageMasthead
         eyebrow="Pilihan kendaraan"
         title="Armada untuk rencana perjalanan Anda."
-        description="Model dan kapasitas berikut tercantum pada informasi layanan Banjarmasin. Ketersediaan armada untuk tanggal Anda dikonfirmasi langsung oleh tim."
+        description="Jelajahi model kendaraan untuk kebutuhan perjalanan Anda. Konfirmasikan kapasitas, fasilitas, dan ketersediaan unit kepada tim sebelum pemesanan."
         image="/armada/innova-reborn.webp"
         imageAlt="Innova Reborn dari daftar armada Banjarmasin"
         caption="Pilihan kendaraan / Banjarmasin"
@@ -197,34 +198,60 @@ export function BanjarmasinFleetPage() {
             <h2 id="fleet-title">Pilih berdasarkan kebutuhan.</h2>
           </div>
           <p>
-            Kapasitas merupakan informasi yang tercantum; ruang untuk barang,
-            jenis layanan, dan ketersediaan perlu dibicarakan saat konsultasi.
+            Pilih kendaraan berdasarkan jumlah penumpang, bagasi, dan rencana
+            perjalanan. Kapasitas serta layanan untuk setiap model perlu
+            dikonfirmasi kepada tim.
           </p>
         </div>
-        <div className={styles.fleetEditorial}>
-          {banjarmasinVehicles.map((vehicle, index) => (
-            <article className={styles.fleetEditorialItem} key={vehicle.name}>
-              <div className={styles.fleetEditorialImage}>
-                <Image src={vehicle.image} alt={vehicle.alt} fill sizes="90px" />
-              </div>
-              <span>0{index + 1} / {vehicle.highlights[0]}</span>
-              <div>
+        <div className={styles.fleetCardGrid}>
+          {banjarmasinFleet.map((vehicle, index) => (
+            <article className={styles.fleetCard} key={vehicle.name}>
+              {vehicle.image && (
+                <div className={styles.fleetCardPhoto}>
+                  <Image
+                    src={vehicle.image}
+                    alt={`Foto ${vehicle.name}`}
+                    fill
+                    sizes="(max-width: 480px) 90vw, (max-width: 700px) 44vw, (max-width: 980px) 30vw, 22vw"
+                  />
+                  <span className={styles.fleetCardNumber}>
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                </div>
+              )}
+              <div className={styles.fleetCardBody}>
                 <h3>{vehicle.name}</h3>
-                <p className={styles.fleetSpecs}>
-                  <span>{vehicle.capacity_label}</span>
-                  {vehicle.details.map(({ label, value }) => (
-                    <span key={label}>{label}: {value}</span>
-                  ))}
+                <p className={styles.fleetCardLabel}>HARGA SEWA</p>
+                <p className={styles.fleetCardPrice}>Hubungi admin untuk tarif</p>
+                <div className={styles.fleetCardDetails}>
+                  <div>
+                    <span>SPESIFIKASI</span>
+                    <strong>Konfirmasi</strong>
+                  </div>
+                  <div>
+                    <span>KETERSEDIAAN</span>
+                    <strong>Cek tanggal</strong>
+                  </div>
+                </div>
+                <p className={styles.fleetCardNote}>
+                  Detail unit dan layanan dikonfirmasi sebelum pemesanan.
                 </p>
+                <a
+                  className={styles.fleetCardButton}
+                  href={banjarmasinBookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`Tanyakan harga dan ketersediaan ${vehicle.name} melalui WhatsApp`}
+                >
+                  Pesan via WhatsApp <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
               </div>
-              <p>{vehicle.usage}</p>
             </article>
           ))}
         </div>
         <p className={styles.configurationNote}>
-          Foto kendaraan merupakan aset armada VRN. Rincian transmisi dan
-          fasilitas per unit: NEEDS_CONFIGURATION. Pastikan model, kondisi,
-          serta ketersediaannya kepada tim sebelum pemesanan.
+          Ketersediaan armada dapat berbeda menurut tanggal dan jenis layanan.
+          Konfirmasikan detail unit kepada tim sebelum pemesanan.
         </p>
       </section>
 
@@ -238,57 +265,40 @@ export function BanjarmasinFleetPage() {
 }
 
 export function BanjarmasinGalleryPage() {
-  const images = [
-    {
-      image: "/kalimantan/armada/hiace-premio.webp",
-      alt: "Hiace Premio dari aset armada VRN",
-      caption: "Hiace Premio / armada rombongan",
-    },
-    {
-      image: "/kalimantan/armada/Alphard.webp",
-      alt: "Toyota Alphard dari aset armada regional VRN",
-      caption: "Toyota Alphard / referensi aset regional",
-    },
-    {
-      image: "/kalimantan/kalimantan-road.webp",
-      alt: "Jalan di Kalimantan dari koleksi visual regional VRN",
-      caption: "Perjalanan / visual Kalimantan",
-    },
-  ];
   return (
     <main className={styles.subpage}>
       <PageMasthead
         eyebrow="Dokumentasi visual"
-        title="Kendaraan, perjalanan, dan cerita yang menunggu."
-        description="Jelajahi aset kendaraan dan visual perjalanan yang tersedia. Foto interior, dokumentasi perjalanan khusus Banjarmasin, serta foto pelanggan berizin belum tersedia pada repository."
+        title="Galeri armada Banjarmasin."
+        description="Lihat dokumentasi kendaraan Vicky Rentcar. Foto menjadi referensi visual; model dan ketersediaan unit untuk tanggal perjalanan perlu dikonfirmasi kepada tim."
         image="/kalimantan/kalimantan-hero.webp"
         imageAlt="Lanskap perjalanan Kalimantan dari koleksi visual VRN"
-        caption="Koleksi visual regional / bukan dokumentasi pelanggan"
+        caption="Dokumentasi armada Vicky Rentcar"
       />
       <section className={styles.editorialSection} aria-labelledby="gallery-title">
         <div className={styles.editorialHeading}>
           <div>
             <p className={styles.subpageKicker}>Arsip terbuka / 01</p>
-            <h2 id="gallery-title">Yang sudah terdokumentasi.</h2>
+            <h2 id="gallery-title">Dokumentasi kendaraan.</h2>
           </div>
           <p>
-            Setiap gambar diberi keterangan sesuai aset yang tersedia. Foto
-            pelanggan hanya ditampilkan jika dokumentasi dan izinnya tersedia.
+            Pilih foto untuk melihat koleksi kendaraan. Pastikan model dan
+            ketersediaan unit Banjarmasin kepada tim sebelum pemesanan.
           </p>
         </div>
-        <div className={styles.editorialGallery}>
-          {images.map(({ image, alt, caption }) => (
+        <div className={styles.fleetPhotoGallery}>
+          {banjarmasinGalleryImages.map(({ image, alt, caption }) => (
             <figure className={styles.galleryFigure} key={image}>
-              <Image src={image} alt={alt} fill sizes="(max-width: 700px) 100vw, 60vw" />
+              <Image
+                src={image}
+                alt={alt}
+                fill
+                sizes="(max-width: 700px) 50vw, (max-width: 980px) 33vw, 25vw"
+              />
               <figcaption>{caption}</figcaption>
             </figure>
           ))}
         </div>
-        <p className={styles.configurationNote}>
-          Interior kendaraan, dokumentasi perjalanan Banjarmasin, dan foto
-          pelanggan dengan izin: NEEDS_CONFIGURATION. Visual Alphard berasal
-          dari aset armada regional dan bukan konfirmasi unit Banjarmasin.
-        </p>
         <Link className={styles.subpageTextLink} href="/banjarmasin/armada/">
           Lihat data armada Banjarmasin <ArrowRight size={15} aria-hidden="true" />
         </Link>

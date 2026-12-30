@@ -10,8 +10,9 @@ import {
   Plane,
   Users,
 } from "lucide-react";
-import { banjarmasinVehicles } from "@/data/knowledge/vehicles";
 import { banjarmasinBookingUrl } from "./banjarmasin-links";
+import { banjarmasinHomeFleet } from "./banjarmasin-fleet";
+import { banjarmasinGalleryImages } from "./banjarmasin-gallery";
 import styles from "./banjarmasin.module.css";
 
 const services = [
@@ -77,8 +78,8 @@ const discoveryPages = [
     description:
       "Kenali model kendaraan yang tercantum dan tanyakan ketersediaannya untuk tanggal perjalanan Anda.",
     href: "/banjarmasin/armada/",
-    image: "/armada/innova-reborn.webp",
-    imageAlt: "Innova Reborn dari daftar armada Banjarmasin",
+    image: "/banjarmasin/armada-banjarmasin.webp",
+    imageAlt: "Beberapa mobil dari armada Banjarmasin",
   },
   {
     number: "02",
@@ -87,8 +88,8 @@ const discoveryPages = [
     description:
       "Jelajahi koleksi visual kendaraan dan perjalanan regional dengan keterangan yang transparan.",
     href: "/banjarmasin/galeri/",
-    image: "/kalimantan/kalimantan-road.webp",
-    imageAlt: "Visual perjalanan darat dari koleksi regional Kalimantan",
+    image: "/banjarmasin/galeri-kendaraan-perjalanan.webp",
+    imageAlt: "Armada kendaraan untuk perjalanan di Banjarmasin",
   },
   {
     number: "03",
@@ -201,7 +202,7 @@ const questions = [
   {
     question: "Mobil apa saja yang tersedia?",
     answer:
-      "Pilihan armada yang tercantum meliputi Avanza, Innova Reborn, dan Hiace Premio. Ketersediaan dapat berbeda sesuai tanggal perjalanan. Sampaikan jumlah penumpang dan bagasi agar tim dapat membantu memilih kendaraan yang sesuai.",
+      "Lihat daftar model di halaman Armada Banjarmasin. Konfirmasikan kapasitas, fasilitas, harga, dan ketersediaan untuk tanggal perjalanan Anda kepada tim.",
   },
   {
     question: "Apa yang perlu disiapkan saat meminta pemesanan?",
@@ -240,8 +241,8 @@ export default function BanjarmasinExperience() {
       <section className={styles.hero} aria-labelledby="banjarmasin-title">
         <Image
           className={styles.heroImage}
-          src="/kalimantan/kalimantan-hero.webp"
-          alt="Mobil keluarga melintasi jalan di lanskap Kalimantan"
+          src="/banjarmasin/hero-section.webp"
+          alt="Jalan berkelok di antara hutan dan perbukitan Kalimantan saat matahari terbit"
           fill
           priority
           sizes="100vw"
@@ -425,17 +426,30 @@ export default function BanjarmasinExperience() {
           </p>
         </Content>
         <div className={styles.vehicleGrid}>
-          {banjarmasinVehicles.map((vehicle, i) => (
+          {banjarmasinHomeFleet.map((vehicle, i) => (
             <Content className={styles.vehicleCard} key={vehicle.name}>
               <div className={styles.vehicleImage}>
-                <Image src={vehicle.image} alt={vehicle.alt} fill sizes="(max-width: 760px) 100vw, 33vw" />
+                {vehicle.image ? (
+                  <Image
+                    src={vehicle.image}
+                    alt={`Foto ${vehicle.name}`}
+                    fill
+                    sizes="(max-width: 760px) 100vw, 33vw"
+                  />
+                ) : (
+                  <div className={styles.vehicleImagePlaceholder} aria-hidden="true">
+                    Foto belum tersedia
+                  </div>
+                )}
                 <span>0{i + 1}</span>
               </div>
               <div className={styles.vehicleInfo}>
                 <div>
                   <h3>{vehicle.name}</h3>
-                  <p>{vehicle.highlights[0]} · {vehicle.capacity_label}</p>
-                  <p className={styles.vehicleFit}>{vehicle.usage}</p>
+                  <p>Armada Banjarmasin</p>
+                  <p className={styles.vehicleFit}>
+                    Konfirmasikan ketersediaan untuk tanggal perjalanan Anda.
+                  </p>
                 </div>
                 <a href={banjarmasinBookingUrl} target="_blank" rel="noopener noreferrer" aria-label={`Tanya ketersediaan ${vehicle.name}`}>
                   <ArrowUpRight size={18} aria-hidden="true" />
@@ -450,52 +464,34 @@ export default function BanjarmasinExperience() {
         <div className={styles.editorialHeading}>
           <div>
             <p className={styles.subpageKicker}>Arsip visual / Banjarmasin</p>
-            <h2 id="home-gallery-title">Kenali kendaraan sebelum memilih.</h2>
+            <h2 id="home-gallery-title">Galeri armada Banjarmasin.</h2>
           </div>
           <div>
             <p>
-              Jelajahi aset kendaraan dan visual regional yang tersedia. Foto
-              interior serta dokumentasi perjalanan khusus Banjarmasin belum
-              tersedia.
+              Lihat dokumentasi kendaraan Vicky Rentcar. Foto menjadi
+              referensi visual; konfirmasikan model dan ketersediaannya kepada
+              tim sebelum memesan.
             </p>
             <Link className={styles.subpageTextLink} href="/banjarmasin/galeri/">
-              Buka galeri <ArrowRight size={15} aria-hidden="true" />
+              Lihat semua foto <ArrowRight size={15} aria-hidden="true" />
             </Link>
           </div>
         </div>
         <div className={styles.editorialGallery}>
-          <figure className={styles.galleryFigure}>
-            <Image
-              src="/kalimantan/armada/hiace-premio.webp"
-              alt="Hiace Premio dari aset armada VRN"
-              fill
-              sizes="(max-width: 700px) 100vw, 60vw"
-            />
-            <figcaption>Hiace Premio / armada rombongan</figcaption>
-          </figure>
-          <figure className={styles.galleryFigure}>
-            <Image
-              src="/armada/toyota-all-new-avanza.webp"
-              alt="Toyota Avanza dari daftar armada Banjarmasin"
-              fill
-              sizes="(max-width: 700px) 100vw, 40vw"
-            />
-            <figcaption>Toyota Avanza / pilihan kendaraan</figcaption>
-          </figure>
-          <figure className={styles.galleryFigure}>
-            <Image
-              src="/kalimantan/kalimantan-road.webp"
-              alt="Visual jalan di Kalimantan dari koleksi regional VRN"
-              fill
-              sizes="(max-width: 700px) 100vw, 40vw"
-            />
-            <figcaption>Visual perjalanan / Kalimantan</figcaption>
-          </figure>
+          {banjarmasinGalleryImages.slice(0, 3).map(({ image, alt, caption }, index) => (
+            <figure className={styles.galleryFigure} key={image}>
+              <Image
+                src={image}
+                alt={alt}
+                fill
+                sizes={index === 0
+                  ? "(max-width: 700px) 100vw, 60vw"
+                  : "(max-width: 700px) 50vw, 40vw"}
+              />
+              <figcaption>{caption}</figcaption>
+            </figure>
+          ))}
         </div>
-        <p className={styles.configurationNote}>
-          Foto interior, dokumentasi perjalanan Banjarmasin, dan foto pelanggan
-          berizin: NEEDS_CONFIGURATION.
-        </p>
       </section>
 
       <section className={styles.area} id="area">
