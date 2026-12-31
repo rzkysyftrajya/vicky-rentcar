@@ -98,8 +98,8 @@ const discoveryPages = [
     description:
       "Temukan layanan yang tersedia dan buka detail untuk kebutuhan perjalanan Anda.",
     href: "/banjarmasin/layanan/",
-    image: "/kalimantan/hero-section.webp",
-    imageAlt: "Visual perjalanan regional Kalimantan",
+    image: "/banjarmasin/semua-layanan.webp",
+    imageAlt: "Pelanggan disambut sopir di samping mobil rental",
   },
   {
     number: "04",
@@ -108,8 +108,8 @@ const discoveryPages = [
     description:
       "Baca jawaban seputar pemesanan, layanan, dan informasi yang perlu dikonfirmasi.",
     href: "/banjarmasin/faq/",
-    image: "/kalimantan/buka-laptop.webp",
-    imageAlt: "Visual laptop dari koleksi regional VRN",
+    image: "/banjarmasin/faq-rental-mobil.webp",
+    imageAlt: "Pelanggan berkonsultasi dengan staf rental mobil",
   },
   {
     number: "05",
@@ -118,8 +118,8 @@ const discoveryPages = [
     description:
       "Kenali kuliner, destinasi, budaya, dan wilayah lewat panduan dengan sumber yang jelas.",
     href: "/banjarmasin/jelajahi/",
-    image: "/kalimantan/bukan-cuma-soal-sampai-tujuan.webp",
-    imageAlt: "Visual perjalanan Kalimantan dari koleksi regional VRN",
+    image: "/banjarmasin/jelajahi-banjarmasin.webp",
+    imageAlt: "Wisatawan berbincang dengan pedagang di pasar terapung Banjarmasin",
   },
   {
     number: "06",
@@ -128,8 +128,9 @@ const discoveryPages = [
     description:
       "Lihat informasi Hiace Premio untuk rombongan dan konsultasikan tanggal serta ketersediaannya.",
     href: "/banjarmasin/layanan/sewa-hiace-banjarmasin/",
-    image: "/kalimantan/armada/hiace-premio.webp",
-    imageAlt: "Hiace Premio dari aset armada regional VRN",
+    image: "/banjarmasin/sewa-hiace.webp",
+    imageAlt: "Toyota Hiace di depan gedung di Banjarmasin",
+    imagePosition: "center 80%",
   },
   {
     number: "07",
@@ -138,8 +139,8 @@ const discoveryPages = [
     description:
       "Buka halaman konsultasi Alphard. Ketersediaan unit di Banjarmasin perlu dikonfirmasi.",
     href: "/banjarmasin/layanan/sewa-alphard-banjarmasin/",
-    image: "/kalimantan/armada/Alphard.webp",
-    imageAlt: "Alphard dari aset armada regional VRN",
+    image: "/banjarmasin/sewa-alphard.webp",
+    imageAlt: "Toyota Alphard untuk layanan sewa di Banjarmasin",
   },
   {
     number: "08",
@@ -148,8 +149,8 @@ const discoveryPages = [
     description:
       "Pelajari informasi layanan Bandara Syamsudin Noor dan detail yang perlu disiapkan.",
     href: "/banjarmasin/layanan/antar-jemput-bandara/",
-    image: "/kalimantan/kalimantan-hero.webp",
-    imageAlt: "Visual perjalanan Kalimantan dari koleksi regional VRN",
+    image: "/banjarmasin/antar-jemput-bandara.webp",
+    imageAlt: "Armada antar-jemput di Bandara Syamsudin Noor Banjarmasin",
   },
 ];
 
@@ -301,10 +302,10 @@ export default function BanjarmasinExperience() {
           </p>
         </div>
         <nav className={styles.homeDiscoveryGrid} aria-label="Jelajahi halaman Banjarmasin">
-          {discoveryPages.map(({ number, category, title, description, href, image, imageAlt }) => (
+          {discoveryPages.map(({ number, category, title, description, href, image, imageAlt, imagePosition }) => (
             <Link className={styles.homeDiscoveryCard} href={href} key={href}>
               <div className={styles.homeDiscoveryImage}>
-                <Image src={image} alt={imageAlt} fill sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" />
+                <Image src={image} alt={imageAlt} fill sizes="(max-width: 700px) 50vw, (max-width: 1100px) 33vw, 25vw" style={imagePosition ? { objectPosition: imagePosition } : undefined} />
                 <span>{number}</span>
               </div>
               <div className={styles.homeDiscoveryCopy}>
